@@ -17,32 +17,35 @@
 ## STACK TECNOLÓGICO
 
 ### Frontend
-- **React** - Librería para construir interfaces de usuario interactivas
-- **Tailwind CSS** - Framework de estilos para diseño responsivo y moderno
-- **Pyodide** - Ejecutar Python directamente en el navegador sin servidor
-- **Monaco Editor** - Editor de código profesional (mismo de VS Code)
+- **React (18.3.1)** - Librería para construir interfaces de usuario interactivas
+- **Tailwind CSS (3.4.17)** - Framework de estilos para diseño responsivo y moderno
+- **Pyodide (0.28.3)** - Ejecutar Python directamente en el navegador sin servidor
+- **Monaco Editor (4.6.0)** - Editor de código profesional (mismo de VS Code)
 
 ### Backend
-- **Node.js + Express** - Servidor y creación de API REST
-- **Socket.io** - Comunicación en tiempo real para el playground
+- **Node.js (20.19.5 LTS) + Express (5.X)** - Servidor y creación de API REST
+- **Socket.io (4.X)** - Comunicación en tiempo real para el playground
 - **JWT (jsonwebtoken)** - Tokens seguros para autenticación y autorización
-- **Multer** - Manejo de carga de archivos
+- **Multer (2.0.1)** - Manejo de carga de archivos
+- **OAuth (0.12.2)** - 
 
 ### Base de Datos
-- **PostgreSQL** - Base de datos relacional robusta
+- **PostgreSQL (15)** - Base de datos relacional robusta
 - **Prisma** - ORM moderno para Node.js que facilita las consultas
 
 ### Servicios Externos
 - **Cloudinary** - Almacenamiento en la nube de imágenes y videos (evita guardarlos en BD)
 - **YouTube API** - Integración de videos externos para tópicos
-- **SendGrid/Nodemailer** - Envío de correos (notificaciones, recuperación de contraseña)
+- **Nodemailer** - Envío de correos (notificaciones, recuperación de contraseña)
 
 ### DevOps y Herramientas
 - **Git + GitHub** - Control de versiones del código
 - **GitHub Projects** - Tablero Kanban para gestión de tareas
 - **Docker** - Contenerización para ambientes de desarrollo consistentes
 - **GitHub Actions** - CI/CD para pruebas y deployment automático
-- **Jest + React Testing Library** - Testing unitario y de integración
+- **Jest (30.0) + React Testing Library** - Testing unitario y de integración
+- **Eslint (7.32.0)** -
+
 
 ---
 
@@ -264,6 +267,9 @@ Para considerar una User Story como completada, debe cumplir:
 - Integrado en la rama principal (main)
 - Probado en ambiente de desarrollo
 - Cumple con los criterios de aceptación definidos
+- Toda la documentacion y los estandares de codificacion, estaran en español
+- Los commits tambien seran en español
+- La organizacion de ramas sera por nombres, cada uno tendra una, y debera pushear sus cambios a develop, y al finalizar el sprint se pusheara de develop a main
 
 ---
 
@@ -294,6 +300,6 @@ Para considerar una User Story como completada, debe cumplir:
 ---
 
 **Documento creado:** 30 de septiembre, 2025  
-**Última actualización:** 30 de septiembre, 2025  
+**Última actualización:** 30 de septiembre, 2025 (Julio hizo cambios)  
 **Equipo:** 4 desarrolladores  
 **Metodología:** Scrum - Sprints de 2 semanas
